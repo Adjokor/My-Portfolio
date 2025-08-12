@@ -5,7 +5,7 @@ I am a cybersecurity enthusiast and penetration tester with hands-on experience 
 Currently working at the **Ghana Atomic Energy Commission** as a National Service personnel in penetration testing.
 
 ## 🎯 Skills
-- Penetration Testing (Nmap, Metasploit, Burp Suite)
+- Penetration Testing (Nmap, Nessus, OpenVas, Metasploit, Burp Suite)
 - Digital Forensics (Autopsy, FTK Imager)
 - Network Security (Firewalls, IDS/IPS)
 - Incident Response & Malware Analysis
@@ -14,7 +14,7 @@ Currently working at the **Ghana Atomic Energy Commission** as a National Servic
 ## 🛡 Featured Projects
 
 ### 1. Web Application Penetration Test
-- **Tools:** OWASP ZAP, Burp Suite
+- **Tools:** OWASP ZAP, Burp Suite, Nmap, Nessus, OpenVas
 - **Description:** Identified and documented vulnerabilities in a test web application.
 - [View Report](penetration-testing/vulnerability-report-template.docx)
 
@@ -27,8 +27,9 @@ Currently working at the **Ghana Atomic Energy Commission** as a National Servic
 - Cisco – Introduction to Cybersecurity
 - Cisco – Cybersecurity Essentials
 - Cisco – Networking Basics
+- Cisco - IT Customer Support
 
 ## 📫 Contact
-- **Email:** nadjorkor98@gmail.com
-- **LinkedIn:** [Your LinkedIn Link](https://linkedin.com/in/yourprofile)
+- **Email:** jorkorlyn@gmail.com
+- **LinkedIn:** [Your LinkedIn Link](www.linkedin.com/in/genevieve-adjokor-adjetey-933a1023)
 - **GitHub:** [Your GitHub Link](https://github.com/yourusername)
