@@ -1,4 +1,4 @@
-# 🛡 Cybersecurity Portfolio – Genevieve Adjetey
+# 🛡 Cybersecurity Portfolio – Genevieve Adjokor Adjetey
 
 ## 👩‍💻 About Me
 I am a cybersecurity enthusiast and penetration tester with hands-on experience in network security, vulnerability assessment, and incident response.  
@@ -32,4 +32,4 @@ Currently working at the **Ghana Atomic Energy Commission** as a National Servic
 ## 📫 Contact
 - **Email:** jorkorlyn@gmail.com
 - **LinkedIn:** [Your LinkedIn Link](www.linkedin.com/in/genevieve-adjokor-adjetey-933a1023)
-- **GitHub:** [Your GitHub Link](https://github.com/yourusername)
+- **GitHub:** [Your GitHub Link](https://github.com/Adjokor)
